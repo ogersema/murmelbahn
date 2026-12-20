@@ -46,6 +46,13 @@
 		}
 	});
 
+	// Ask the browser to keep the saved progress and high scores.
+	window.addEventListener('pointerup', function () {
+		if (navigator.storage && navigator.storage.persist) {
+			navigator.storage.persist().catch(function () {});
+		}
+	}, { once: true });
+
 	// Show a new version at once instead of on the next visit.
 	if ('serviceWorker' in navigator) {
 		var hadVersion = Boolean(navigator.serviceWorker.controller);
