@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798103491|1487743';
+const CACHE_VERSION = '1798122944|1517120';
 /** @type {string} */
 const CACHE_PREFIX = 'Murmelbahn-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
